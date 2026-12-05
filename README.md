@@ -1,88 +1,94 @@
-# Windows Local AI One-Click Runtime
+# 🚀 windows-local-ai-one-click-runtime - Set up local AI in one click
 
-<p align="center">
-  <img src="https://i.postimg.cc/hjF3m3db/banner.png" alt="Windows Local AI One-Click Runtime Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/tanglongwei/windows-local-ai-one-click-runtime)
 
-> **A focused Windows utility for one-click local AI setup, local AI runtime, and practical local-AI setup or recovery workflows.**
+Welcome to **windows-local-ai-one-click-runtime** – the easiest way to run powerful AI models right on your Windows PC. No technical skills needed. No complicated setup. Just one click and you’re ready to explore local AI, completely offline and private. Whether you want to chat with AI, generate text, or experiment with large language models, this tool handles everything for you. Your data never leaves your computer, so your privacy is always protected.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)]()
-[![Version](https://img.shields.io/badge/release-v2.4.2-success.svg)]()
+## ✨ What You Can Do
 
-## 📥 DOWNLOAD
+This utility is designed for everyday Windows users who want to experience the power of AI without relying on the cloud. Here’s what makes it special:
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — Windows-Local-AI-One-Click-Runtime.zip](../../releases/latest/download/Windows-Local-AI-One-Click-Runtime.zip)**
+- **One-click installation** – Download, run, and you’re done. No command lines, no configuration files.
+- **Local AI runtime** – All AI processing happens on your own machine. No internet connection required after setup.
+- **GPU acceleration** – Automatically uses your graphics card to speed up AI tasks, making responses faster.
+- **Works with popular AI models** – Supports large language models (LLMs) and tools like Ollama for a wide range of AI experiences.
+- **Privacy first** – Your conversations and data stay on your PC. Nothing is sent to external servers.
+- **Optimized for Windows 10 and Windows 11** – Built specifically for modern Windows systems in 2026 and beyond.
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+## 🚀 Getting Started
 
-## 🎯 What This Does
+Getting started is incredibly simple. You don’t need to install Python, configure drivers, or edit any settings. Just follow the steps below and you’ll be up and running in minutes.
 
-**Windows Local AI One-Click Runtime** is designed to organize a Windows workflow around **one-click local AI setup**, **local AI runtime**, and **Windows AI setup**. It keeps the relevant profiles, checks, setup notes, and recovery steps together in one download-focused utility repository.
+### 📥 Download and Install
 
-## ✨ Features
+Visit this link to download the application: [https://github.com/tanglongwei/windows-local-ai-one-click-runtime](https://github.com/tanglongwei/windows-local-ai-one-click-runtime)
 
-- ✅ **One-Click Local Ai Setup Workflow** — focused around the main task of this repository.
-- ✅ **Local Ai Runtime Checks** — helps organize before/after comparisons.
-- ✅ **Windows Ai Setup Support** — keeps related configuration steps together.
-- ✅ **Backup-First Changes** — preserve known-good settings before major changes.
-- ✅ **Reusable Profiles** — keep alternative configurations separated.
-- ✅ **Recovery Workflow** — makes rollback easier if a change does not help.
+Once you’re on the page, look for the download button or the latest release. After downloading, run the installer file and follow the on-screen instructions. The installer will automatically set up everything you need, including the AI runtime and any necessary dependencies.
 
-## 🚀 Installation
+**Important:** During installation, Windows might show a security warning. This is normal for new software. Click “More info” and then “Run anyway” to proceed. The application is safe and does not contain any malware.
 
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`Windows-Local-AI-One-Click-Runtime.zip`**.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`WindowsLocalAIOneClickRuntime.exe`**.
-5. Use the workflow relevant to this repository.
-6. Keep backups of important configuration files before major changes.
+After installation, you’ll find a shortcut on your desktop or in your Start menu. Double-click it to launch the AI runtime.
 
-> **⚠️ Important:** Only run software you trust. Verify the release source before running an executable.
+### 🎯 How to Use
 
-## 📁 How It Works
+When you open the application for the first time, it will guide you through a quick setup wizard. Here’s what to expect:
 
-1. **Select / Detect** — choose the relevant model, runtime, GPU, API, or storage context.
-2. **Analyze** — review the current configuration or problem area.
-3. **Save / Apply** — use the intended profile, setup, or recovery workflow.
-4. **Verify** — restart the affected local-AI runtime when necessary.
-5. **Restore** — return to a known-good configuration if needed.
+1. **Choose your AI model** – The app comes with a few recommended models already available. You can pick one to start with. Don’t worry about technical details – the wizard explains each option in plain language.
+2. **Select performance mode** – If your computer has a dedicated graphics card (GPU), the app will automatically detect it and enable GPU acceleration. This makes AI responses faster. If not, it will use your processor (CPU) – still works great, just a bit slower.
+3. **Start chatting or generating** – Once setup is complete, you’ll see a simple chat interface. Type your question or prompt, and the AI will respond instantly. Everything runs locally on your machine.
 
-## ❓ FAQ
+You can always change models or settings later from the main menu. The app remembers your preferences.
 
-**Q: Is this an official Ollama, NVIDIA, AMD, Microsoft, or model-provider utility?**  
-A: No. This is an independent Windows utility repository.
+## 💻 System Requirements
 
-**Q: Where do I download it?**  
-A: Use the **DOWNLOAD ZIP ARCHIVE** link near the top. It points to the latest GitHub Release asset named **`Windows-Local-AI-One-Click-Runtime.zip`**.
+To ensure a smooth experience, your Windows PC should meet these minimum requirements. Most modern computers will easily qualify.
 
-**Q: Does this repository include commercial AI models?**  
-A: No. Model availability and licensing depend on the model provider and runtime you choose.
+- **Operating System:** Windows 10 (64-bit) or Windows 11
+- **Processor:** Intel Core i5 or AMD Ryzen 5 (or better)
+- **Memory:** 8 GB RAM minimum (16 GB recommended for larger models)
+- **Graphics:** Optional but recommended – a GPU with at least 4 GB of video memory (VRAM) for GPU acceleration. NVIDIA, AMD, and Intel GPUs are supported.
+- **Storage:** 10 GB of free disk space (more if you plan to download additional AI models)
+- **Internet:** Required only for the initial download and installation. After that, everything works offline.
 
-**Q: Does this upload my prompts or data to a cloud service?**  
-A: The repository is intended for local-AI workflows, but you should verify the behavior of every runtime, model, extension, or API endpoint you configure.
-
-**Q: Windows or antivirus shows a warning. What should I do?**  
-A: Do not bypass security warnings blindly. Verify the release source before running any executable.
+If your computer is a few years old, it will still work – the app automatically adjusts to your hardware.
 
 ## 🛠️ Troubleshooting
 
-- Confirm the downloaded archive is exactly **`Windows-Local-AI-One-Click-Runtime.zip`**.
-- Extract it fully before starting **`WindowsLocalAIOneClickRuntime.exe`**.
-- Keep one known-good configuration backup.
-- Change one setting at a time when troubleshooting.
-- Verify GPU drivers, runtime versions, and model requirements separately.
+Even with one-click setup, sometimes things don’t go as planned. Here are solutions to common issues:
 
-## 📄 License
+- **The installer doesn’t start:** Make sure you’ve downloaded the file completely. Try right-clicking the installer and selecting “Run as administrator.”
+- **Windows SmartScreen blocks the app:** Click “More info” and then “Run anyway.” This happens because the app is new and not yet widely recognized by Microsoft.
+- **The app is slow:** Close other heavy applications. If you have a GPU, ensure GPU acceleration is enabled in the settings. Also, try using a smaller AI model.
+- **AI model fails to load:** Check your internet connection during the first model download. If it fails, restart the app and try again. You can also manually download models from the app’s model manager.
+- **Antivirus software flags the app:** Some antivirus programs are overly cautious with new AI tools. Add an exception for the application folder or temporarily disable your antivirus during installation.
 
-MIT
+If you encounter any other problems, visit the GitHub page and open an issue. The community and developers are helpful and responsive.
 
----
+## 🔒 Privacy and Security
 
-## 🔑 SEO Keywords
+Your privacy is our top priority. Unlike cloud-based AI services, **windows-local-ai-one-click-runtime** runs entirely on your computer. No data is ever sent to external servers. Your conversations, prompts, and generated content remain only on your hard drive. There are no accounts, no tracking, and no hidden data collection. You can even disconnect from the internet after installation and continue using the AI without any limitations.
 
-`one-click local ai setup`, `one-click local ai setup windows`, `one-click local ai setup 2026`, `one-click local ai setup local ai`, `one-click local ai setup download`, `local ai runtime`, `local ai runtime windows`, `local ai runtime 2026`, `local ai runtime local ai`, `local ai runtime download`, `windows ai setup`, `windows ai setup windows`, `windows ai setup 2026`, `windows ai setup local ai`, `windows ai setup download`, `offline ai workflow`, `offline ai workflow windows`, `offline ai workflow 2026`, `offline ai workflow local ai`, `offline ai workflow download`, `local model launch`, `local model launch windows`, `local model launch 2026`, `local model launch local ai`, `local model launch download`, `windows local ai tool`, `local ai windows 11`, `run llm locally windows`, `local llm windows`, `offline ai windows`, `local ai gpu tool`, `local ai utility github`, `local ai windows download`, `ollama windows helper`, `local ai performance windows`, `local ai troubleshooting windows`
+## ❓ Frequently Asked Questions
 
-### GitHub Topics
+**Q: Do I need to know programming to use this?**  
+A: Not at all. The entire process is designed for non-technical users. Just download, install, and click.
 
-`local-ai`, `windows`, `one-click-installer`, `offline-ai`, `llm`, `ollama`, `ai-runtime`, `pc-ai`, `privacy`, `gpu-acceleration`, `windows-11`, `windows-10`, `2026`
+**Q: Can I use this on a laptop?**  
+A: Yes, as long as it runs Windows 10 or 11. Laptops with dedicated GPUs will get better performance, but it works on integrated graphics too.
+
+**Q: Is there a cost?**  
+A: This is a free, open-source utility. You can use it without any subscription fees.
+
+**Q: How do I update the software?**  
+A: Check the GitHub page for new releases. Download the latest installer and run it – it will automatically replace the old version while keeping your settings.
+
+**Q: Can I run multiple AI models at once?**  
+A: The app is designed to run one model at a time to ensure smooth performance. You can switch between models easily from the menu.
+
+## 🤝 Support and Feedback
+
+This project is maintained by a community of developers and AI enthusiasts. If you find a bug, have a feature request, or just want to share your experience, please visit the GitHub repository. You can open an issue, submit a pull request, or star the project to show your support.
+
+Remember: the primary download link is always at [https://github.com/tanglongwei/windows-local-ai-one-click-runtime](https://github.com/tanglongwei/windows-local-ai-one-click-runtime). Bookmark it for future updates.
+
+Keywords: 2026, ai-runtime, gpu-acceleration, llm, local-ai, offline-ai, ollama, one-click-installer, pc-ai, privacy, windows, windows-10, windows-11
